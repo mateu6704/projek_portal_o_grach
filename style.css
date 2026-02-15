@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+    transition: background-color 0.8s ease;
+}
+
+.kontener-glowny {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.ciekawostka-karta {
+    background: #fdf9f0;
+    border-left: 5px solid #f1c40f;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+
+.etykieta {
+    font-weight: bold;
+    color: #f39c12;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.karta-logowania {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-grupa {
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    width: 250px;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #3498db;
+}
+
+button {
+    padding: 12px 25px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background: #2980b9; }
+
+.siatka-gier {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.gra-karta {
+    background: white;
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.gra-karta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.gra-karta h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.ukryty { display: none; }
+.separator { margin: 30px 0; border: 0; border-top: 2px solid #eee; }
+.sekcja-szukania { text-align: center; margin-bottom: 30px; }
+#wyszukiwarka { width: 80%; max-width: 500px; }
+footer { text-align: center; margin-top: 40px; color: #777; font-size: 0.9rem; }

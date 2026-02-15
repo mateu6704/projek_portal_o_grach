@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal o Grach</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1 id="naglowek-glowny">Portal o Grach Komputerowych</h1>
+    </header>
+
+    <div class="kontener-glowny">
+        
+        <section class="sekcja-info">
+            <div class="ciekawostka-karta">
+                <span class="etykieta">Ciekawostka dnia</span>
+                <p id="tekst-ciekawostki"></p>
+            </div>
+        </section>
+
+        <section class="sekcja-logowania">
+            <div class="karta-logowania" id="panel-logowania">
+                <h3>Zaloguj się</h3>
+                <div class="input-grupa">
+                    <input type="text" id="login-uzytkownika" placeholder="Wpisz swoje imię">
+                    <button id="przycisk-zaloguj">Wejdź</button>
+                </div>
+            </div>
+            <div id="powitanie-uzytkownika" class="ukryty">
+                <h2 id="tekst-powitania"></h2>
+            </div>
+        </section>
+
+        <hr class="separator">
+
+        <section class="sekcja-szukania">
+            <input type="text" id="wyszukiwarka" placeholder="Szukaj ulubionej gry...">
+        </section>
+
+        <section id="lista-gier" class="siatka-gier">
+            </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mini Portal o Grach</p>
+    </footer>
+
+</body>
+</html>
